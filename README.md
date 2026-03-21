@@ -49,4 +49,4 @@ I work at the intersection of systems programming and offensive security, with h
 
 - GitHub: [HJB-2000](https://github.com/HJB-2000)
 - LinkedIn: [jassim-bahmida](https://www.linkedin.com/in/jassim-bahmida-218a60248)
-- Email: your.email@example.com
+- Email: jassim123bahmida@gmail.com
