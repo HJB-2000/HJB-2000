@@ -11,7 +11,7 @@ I work at the intersection of systems programming and offensive security, with h
 - [radare2 PR #24557: Fix null-pointer dereference in ELF parser](https://github.com/radareorg/radare2/pull/24557)  
 	Improved parser robustness and prevented segmentation faults when handling malformed ELF binaries.
 - [rizin PR #6079: Fix issues #2205 {Resolve aav.aav operand symbols to preferred non-auto flags in disassembly output} ](https://github.com/rizinorg/rizin/pull/6079)
-	This PR fixes issue #2205 where disassembly operand rendering can show auto-generated aav.aav.0x... names instead of meaningful
+  	This PR fixes issue #2205 where disassembly operand rendering can show auto-generated aav.aav.0x... names instead of meaningful
 	symbols when multiple flags exist at the same offset.
 ## Currently Working On
 
