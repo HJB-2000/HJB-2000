@@ -25,6 +25,8 @@ THIS PR fixes issue #2205 where disassembly operand rendering can show auto-gene
 ## Projects
 
 ### Systems and Low-Level Engineering
+- [web-server: {nginx like} from scratch](https://github.com/HJB-2000/webserer_core)
+  Web Server Core: C++ HTTP server built from scratch, NGINX-style architecture — request parsing, CGI handling, connection management via advanced I/O multiplexing, modular config.
 - [inception: docker project](https://github.com/HJB-2000/inception)
 		This repository contains a Docker-based web platform built as part of the 42 school project, "Inception". The stack runs several services in isolated containers and exposes a production-like architecture for a WordPress site behind NGINX with TLS.
 	The current build intentionally includes the following services:
