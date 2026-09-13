@@ -25,6 +25,19 @@ THIS PR fixes issue #2205 where disassembly operand rendering can show auto-gene
 ## Projects
 
 ### Systems and Low-Level Engineering
+- [inception: docker project](https://github.com/HJB-2000/inception)
+		This repository contains a Docker-based web platform built as part of the 42 school project, "Inception". The stack runs several services in isolated containers and exposes a production-like architecture for a WordPress site behind NGINX with TLS.
+	The current build intentionally includes the following services:
+	MariaDB
+	WordPress + PHP-FPM
+	NGINX with TLS
+	Redis
+	FTP
+	Static site
+	Adminer
+	cAdvisor
+	Uptime Kuma
+
 - [push-swap](https://github.com/HJB-2000/push-swap)  
 	Algorithm-focused C project emphasizing operation minimization and performance.
 - [42_minishell](https://github.com/HJB-2000/42_minishell)  
