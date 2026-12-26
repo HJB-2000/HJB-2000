@@ -31,7 +31,7 @@ A real-time student workspace: notes, AI study copilot, scheduling, group/privat
 - **Backend:** NestJS/TypeScript + Go services; PostgreSQL with one schema and restricted role per service, pooled through **PgBouncer**; **Redis** for caching and online status; **Kafka** for chat events; **WebSocket gateway** for live messaging and presence; **NGINX** HTTPS gateway; **Docker Compose**.
 - **Frontend:** React, TypeScript, Vite, Tailwind CSS.
 
-### [Webserv](https://github.com/HJB-2000/webserer_core) — HTTP/1.1 server in C++98 (Jul 2026)
+### [Webserv](https://github.com/HJB-2000/Webserv) — HTTP/1.1 server in C++98 (Jul 2026)
 Built from scratch with an **epoll** event loop, keep-alive connections, chunked transfer, virtual hosting, **CGI execution**, autoindex, and a configuration parser.  
 **7.3k LOC across 50 files.**
 
@@ -89,7 +89,7 @@ I completed the full Common Core (100%) and passed **42 Exam Ranks 02–06** —
 | **NetPractice** | TCP/IP addressing, subnet masks, gateways, routing and OSI layers |
 | **C++ Modules 00–09** | OOP: classes, inheritance, polymorphism, templates, STL containers, exceptions, casts |
 | **[Inception](https://github.com/HJB-2000/inception)** | Docker Compose multi-service infrastructure |
-| **[Webserv](https://github.com/HJB-2000/webserer_core)** | HTTP/1.1 server in C++98 (epoll, CGI, config parser) |
+| **[Webserv](https://github.com/HJB-2000/Webserv)** | HTTP/1.1 server in C++98 (epoll, CGI, config parser) |
 | **[Minishell](https://github.com/HJB-2000/42_minishell)** | Bash-like shell in C |
 | **[ft_transcendence / NexusCampus](https://github.com/NexusCampus/nexusCampusV-1)** | Full-stack real-time web platform (Tech Lead, team of 4) |
 | **ft_resume** | Peer-interview and resume/communication exercise |
