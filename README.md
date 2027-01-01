@@ -4,8 +4,6 @@
 
 I'm a software engineering student at **1337 (42 Network)** in Khouribga, Morocco. I completed the **Common Core at 100% (level 12.15/21)** and am currently in the **42 Advanced Part**. I build **real-time backend services** (NestJS, Go, PostgreSQL, Kafka, Redis) and **low-level systems tools** (C/C++ HTTP servers, Unix shell, reverse-engineering tooling). I'm a merged contributor to **rizin** and **radare2**, and I practice security research on **Hack The Box** and real-scope bug-bounty programs.
 
-**Seeking a 4–6-month PFE internship — available immediately — for Backend, Full-Stack, Systems, or Reverse Engineering / Security roles. On-site in Morocco or remote (UTC+1). Open to contract work.**
-
 [![Email](https://img.shields.io/badge/Email-jassim123bahmida%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jassim123bahmida@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jassim%20Bahmida-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jassim-bahmida-218a60248/)
 [![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-loki963%20%C2%B7%20Level%2017-111111?style=flat-square)](https://profile.hackthebox.com/profile/01a03ac6-c644-706d-a703-5a24693c763d)
