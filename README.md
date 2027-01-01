@@ -1,8 +1,8 @@
 # Jassim Bahmida
 
-**Software Engineering Student · 42 Network (1337 School Khouribga),  · Backend & Systems · C/C++ · Python · TypeScript/Go**
+**Junior Software Engineer · 42 Network (1337 Khouribga) · Backend & Systems · C/C++ · Python · TypeScript/Go**
 
-I'm a software engineering student at **1337 (42 Network)** in Khouribga, Morocco. I completed the **Common Core at 100% (level 12.15/21)** and am currently in the **42 Advanced Part**. I build **real-time backend services** (NestJS, Go, PostgreSQL, Kafka, Redis) and **low-level systems tools** (C/C++ HTTP servers, Unix shell, reverse-engineering tooling). I'm a merged contributor to **rizin** and **radare2**, and I practice security research on **Hack The Box** and real-scope bug-bounty programs.
+I'm a junior software engineer **trained at 42 Network (1337, UM6P) in Khouribga, Morocco**, now in the 42 Advanced Curriculum. I build **real-time backend services (NestJS, Go, PostgreSQL, Kafka, Redis)** and **low-level systems tools (C/C++ HTTP server, Unix shell, reverse-engineering tooling)**. I've had **pull requests merged into rizin and radare2**, and I practice **security research on Hack The Box and live bug bounty programs**.
 
 [![Email](https://img.shields.io/badge/Email-jassim123bahmida%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jassim123bahmida@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jassim%20Bahmida-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jassim-bahmida-218a60248/)
